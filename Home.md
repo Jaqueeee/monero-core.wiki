@@ -1,17 +1,17 @@
 
-### BUILD Boost
+# BUILD Boost
 Download boost 1.60 
 http://sourceforge.net/projects/boost/files/boost/1.60.0/boost_1_60_0.zip
 
-### WIN32
-# in normal cmd shell
+# WIN32
+### in normal cmd shell
 cd boost_1_60_0\tools\build\src\engine
 PATH c:\msys32\mingw32\bin;%PATH%
 .\build.bat gcc
 copy bin.ntx86\*.exe ..\..\..\..
 
-### WIN64
-# in normal cmd shell
+# WIN64
+### in normal cmd shell
 cd boost_1_60_0\tools\build\src\engine
 path C:\msys64\mingw64\bin;%PATH%
 .\build.bat gcc
